@@ -23,5 +23,5 @@ This script generates a **privacy policy** in both **JSON** and **HTML** formats
 
 ## Usage
 ```sh
-python script.py
+[python script](https://github.com/kseniaTARgv24/privacy_template/tree/master/PythonApplication1)
 
