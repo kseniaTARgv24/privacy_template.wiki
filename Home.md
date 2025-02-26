@@ -22,6 +22,6 @@ This script generates a **privacy policy** in both **JSON** and **HTML** formats
    - Prints `"done!"` after the HTML file is created.
 
 ## Usage
-```sh
+
 [python script](https://github.com/kseniaTARgv24/privacy_template/tree/master/PythonApplication1)
 
